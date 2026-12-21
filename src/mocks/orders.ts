@@ -27,8 +27,22 @@ export const initialOrders: Order[] = [
     cancelReason: null,
     createdAt: new Date(Date.now() - 1800000).toISOString(),
     items: [
-      { id: 3, productId: 7, title: 'Пицца Маргарита', price: 550, quantity: 1, lineTotal: 550 },
-      { id: 4, productId: 3, title: 'Паста с овощами гриль', price: 520, quantity: 1, lineTotal: 520 },
+      { id: 3, productId: 3, title: 'Паста с овощами гриль', price: 520, quantity: 1, lineTotal: 520 },
+      { id: 4, productId: 7, title: 'Пицца Маргарита', price: 550, quantity: 1, lineTotal: 550 },
+    ],
+  },
+  {
+    id: 3,
+    userId: 4,
+    courierId: 3,
+    status: 'delivered',
+    deliveryAddress: 'г. Москва, ул. Гагарина, д. 5',
+    comment: 'Не звонить',
+    total: 450,
+    cancelReason: null,
+    createdAt: new Date(Date.now() - 86400000).toISOString(),
+    items: [
+      { id: 5, productId: 1, title: 'Боул с киноа и авокадо', price: 450, quantity: 1, lineTotal: 450 },
     ],
   },
 ];
